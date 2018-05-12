@@ -1,4 +1,4 @@
-Mod pack goals: To keep small and only what is needed, fps first. Avoid large combination packs that contain unused stuff.
+To keep small and only what is needed, fps first. Avoid large combination packs that contain unused stuff.
 
 No one is in charge, things have to be agreed on.
 

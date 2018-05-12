@@ -16,4 +16,6 @@ To add to modpack:
 
 5. Gain support from other people.
 
-Don't be vague (hey guys can I get some American stuff).
+6. Once small modular pack is added, if it's unliked/unused it can then easily be removed.
+
+Don't be vague (hey guys can I get some American stuff), if there are no self contained versions of what you want, (like a hmmve in a vehicle pack of 100 vehicles), then you can put the time in and learn to reduce packages yourself (so a vehicle can be about 20MB) or if there is a large community need for a particular vehicle then someone with the knowledge may volunteer but the onus is on you to do most of the work.
